@@ -1,0 +1,13 @@
+[project]
+name = "veccache-cli"
+version = "0.1.0"
+description = "SQLite-backed cache for deterministic text-to-vector responses."
+authors = [{ name = "Hannah B." }]
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+veccache = "veccache:main"
+
+[tool.setuptools]
+py-modules = ["veccache"]
